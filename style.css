@@ -106,17 +106,19 @@ header ul li {
 
 /* HERO SECTION */
 .hero-section {
-    width: 100%;
+    /* border: 1px solid black; */
+    width: 95%;
     min-height: 640px;
-    background: #fff7ef;
+    background: none;
 
     display: grid;
     grid-template-columns: 43% 57%;
     align-items: center;
 
-    padding: 45px 0 45px 5%;
+    padding: 40px 0 45px 5%;
 
     overflow: hidden;
+    margin:  10 auto;
 }
 
 .hero-left {
@@ -160,12 +162,12 @@ header ul li {
 
 .hero-btn {
     height: 58px;
-    padding: 0 24px;
+    padding: 0 14px;
 
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 5px;
+    gap: 4px;
 
     border-radius: 7px;
 
@@ -189,7 +191,7 @@ header ul li {
 .hero-details {
     display: flex;
     align-items: flex-start;
-    gap: 34px;
+    gap: 24px;
 }
 
 .detail-box {
