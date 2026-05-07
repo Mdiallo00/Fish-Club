@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Fish Club</title>
+</head>
+
+
+<body>
+     <header>
+
+        <div class="logo-container">
+            <img src="./logo.png" alt="business-logo">
+            <p>AT GREENBRIAR </p>
+        </div>
+
+        
+                <ul>
+                    <li><a href="menu.html" target="_parent">Home</a></li>
+                    <li><a href="">Menu</a></li>
+                    <li><a href="">Order</a></li>
+                    <li><a href="">About Us</a></li>
+                    <li><a href="">Contact Us</a></li>
+                </ul>
+        
+
+        <div class="telephone-header">
+             <!-- <i class="fa-sharp fa-regular fa-circle-phone"></i> -->
+              <!-- <i class="fa-thin fa-phone"></i> -->
+            <!-- <i class="fa-thin fa-phone" ></i> -->
+             <img src="./icons8-telephone-50.png" alt="">
+            <h3>(404)-963-2127</h3>
+        </div>
+
+          <!-- HAMBURGER MENU -->
+            <div class="menu-toggle">
+                <i class="fa fa-bars"></i>
+            </div>
+
+     </header>
+
+     <!-- <section class="hero-section">
+        <div class="hero-header">
+            <p>Welcome to</p>
+            <h1>FRESH FISH.</h1>
+            <h1> <span>BOLD</span> FLAVOR</h1>
+            <p>Your go-to spot for fresh, made-to-order</p>
+            <p>seafood in Greenbriar Mall</p>
+            <div class="order-buttons-container">
+                <button>View Menu</button>
+                <button> <img src="./shopping-bag.png" alt="">Order Now</button>
+                <button> <img src="./icons8-telephone-50.png" alt="">Call Us</button>
+            </div>
+        </div>
+
+      
+
+     </section> -->
+
+
+
+     <!-- HERO SECTION -->
+
+   <section class="hero-section">
+
+    <div class="hero-left">
+        <p class="hero-welcome">Welcome to</p>
+
+        <h1>
+            FRESH FISH.<br>
+            <span>BOLD</span> FLAVOR.
+        </h1>
+
+        <p class="hero-text">
+            Your go-to spot for fresh, made-to-order<br>
+            seafood in Greenbriar Mall.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="menu.html" class="hero-btn filled">
+                <i class="fa fa-shopping-bag"></i> VIEW MENU
+            </a>
+
+            <a href="#" class="hero-btn outline">
+                <i class="fa fa-shopping-basket"></i> ORDER NOW
+            </a>
+
+            <a href="tel:4049632127" class="hero-btn outline">
+                <i class="fa fa-phone"></i> CALL US
+            </a>
+        </div>
+
+        <div class="hero-details">
+
+            <div class="detail-box">
+                <i class="fa fa-clock-o"></i>
+                <p>
+                    <strong>11:00 AM - 7:00 PM</strong><br>
+                    Mon - Sat
+                </p>
+            </div>
+
+            <div class="detail-box">
+                <i class="fa fa-map-marker"></i>
+                <p>
+                    <strong>Greenbriar Mall</strong><br>
+                    2841 Greenbriar Pkwy SW<br>
+                    Atlanta, GA 30331
+                </p>
+            </div>
+
+            <div class="detail-box">
+                <i class="fa fa-cutlery"></i>
+                <p>
+                    <strong>Fast Service</strong><br>
+                    Freshly Cooked
+                    Every Order
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <img src="./keesha-s-kitchen-KRbF_wsztBE-unsplash.jpg" alt="Fish plate">
+
+        <div class="fresh-label">
+            MADE FRESH<br>
+            EVERY TIME!
+        </div>
+    </div>
+
+</section>
+
+
+
+
+      <!-- Javascript to open hamburger-menu when clicked on mobile -->
+     <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector("header ul");
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+</script>
+</body>
+</html>

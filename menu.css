@@ -1,0 +1,376 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #ded9d2;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+.site-header {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 18px 25px;
+  background: #fffaf2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #ef954d;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo h1 {
+  font-size: 34px;
+  font-style: italic;
+}
+
+.logo p {
+  color: #ef954d;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.fish-icon {
+  font-size: 40px;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #222;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #ef954d;
+}
+
+.phone {
+  font-weight: bold;
+  background: #ef954d;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 30px;
+}
+
+.menu-page {
+  max-width: 1150px;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.panel {
+  padding: 28px 24px;
+  min-height: 360px;
+}
+
+.orange {
+  background: #ef954d;
+}
+
+.white {
+  background: #fff;
+}
+
+.light {
+  background: #fbf7ef;
+  background-image: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 38px 38px;
+}
+
+.blue {
+  background: linear-gradient(#2e84c6, #0961a5);
+  color: #fff;
+}
+
+.food-img {
+  height: 160px;
+  margin-bottom: 20px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+}
+
+.fish-img {
+  background-image: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.05)),
+    url("fish-and-chips.jpg");
+}
+
+.wrap-img {
+  background-image: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.05)),
+    url("wrap.jpg");
+}
+
+h2 {
+  color: #df8746;
+  font-size: 34px;
+  text-transform: uppercase;
+  font-weight: 400;
+  border-bottom: 2px solid currentColor;
+  padding-bottom: 6px;
+  margin-bottom: 7px;
+  line-height: 1;
+}
+
+.orange h2 {
+  color: #222;
+}
+
+.blue h2 {
+  color: #f6a35e;
+}
+
+h2 span {
+  display: block;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.desc {
+  font-size: 13px;
+  font-style: italic;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.price-head,
+.item {
+  display: grid;
+  grid-template-columns: 1fr 52px 52px;
+  gap: 8px;
+  align-items: center;
+}
+
+.price-head span:not(:first-child) {
+  background: #2d8dcc;
+  color: #fff;
+  font-size: 11px;
+  text-align: center;
+  padding: 3px;
+  font-weight: bold;
+}
+
+.orange-label span:not(:first-child) {
+  background: #ef954d;
+}
+
+.item {
+  margin: 12px 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.item p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.item b {
+  background: #2d8dcc;
+  color: #fff;
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  border-radius: 50%;
+  font-size: 11px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blue .item b {
+  background: #ef954d;
+}
+
+.item span {
+  text-align: right;
+}
+
+.single {
+  grid-template-columns: 1fr 70px;
+}
+
+.info-card,
+.brand-card {
+  background: #f7f4ee;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.circle-logo {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 18px;
+  background: #fff;
+  border: 10px solid #2d8dcc;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.circle-logo.large {
+  width: 210px;
+  height: 210px;
+}
+
+.circle-logo .fish {
+  font-size: 46px;
+}
+
+.circle-logo h3 {
+  font-size: 26px;
+  text-transform: uppercase;
+}
+
+.circle-logo p {
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.hours {
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.map {
+  margin: 20px auto;
+  width: 180px;
+  height: 100px;
+  position: relative;
+}
+
+.road {
+  position: absolute;
+  top: 45px;
+  left: 0;
+  width: 180px;
+  height: 8px;
+  background: #aaa;
+}
+
+.road.vertical {
+  width: 8px;
+  height: 100px;
+  left: 86px;
+  top: 0;
+}
+
+.map p {
+  position: absolute;
+  top: 35px;
+  left: 45px;
+  background: #fff;
+  padding: 4px 8px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.address {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 20px;
+}
+
+.tel {
+  font-size: 24px;
+  margin-top: 18px;
+}
+
+.brand-card {
+  background: #fffaf2;
+}
+
+.brand-menu {
+  border: none;
+  color: #ef954d;
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: bold;
+}
+
+.small-panel h2 {
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+.small-panel ul {
+  list-style: none;
+  margin: 12px 0 30px;
+}
+
+.small-panel li {
+  font-size: 15px;
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+.site-footer {
+  max-width: 1150px;
+  margin: 0 auto 40px;
+  padding: 28px;
+  background: #ef954d;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.site-footer h3 {
+  font-size: 22px;
+}
+
+.site-footer p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+@media (max-width: 950px) {
+  .site-header,
+  .site-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    min-height: auto;
+  }
+}
